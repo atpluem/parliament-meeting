@@ -2,6 +2,7 @@ import { Component, OnInit, Input } from '@angular/core';
 import { ViewService } from 'src/app/services/view.service';
 
 @Component({
+  standalone: false,
   selector: 'app-party-view',
   templateUrl: './party-view.component.html',
   styleUrls: ['./party-view.component.css']

@@ -4,6 +4,7 @@ import { from } from 'rxjs';
 import { HttpClient } from '@angular/common/http';
 
 @Component({
+  standalone: false,
   selector: 'app-attendant-rate',
   templateUrl: './attendant-rate.component.html',
   styleUrls: ['./attendant-rate.component.css']

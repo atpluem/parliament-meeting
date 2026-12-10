@@ -7,6 +7,7 @@ import { throwError, Observable } from 'rxjs';
 
 
 @Component({
+  standalone: false,
   selector: 'app-council-member',
   templateUrl: './council-member.component.html',
   styleUrls: ['./council-member.component.css']

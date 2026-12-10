@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from '../../../services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-attendfaction-eachparty',
   templateUrl: './attendfaction-eachparty.component.html',
   styleUrls: ['./attendfaction-eachparty.component.css']

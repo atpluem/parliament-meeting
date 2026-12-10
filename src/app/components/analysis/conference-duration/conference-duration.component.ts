@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from 'src/app/services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-conference-duration',
   templateUrl: './conference-duration.component.html',
   styleUrls: ['./conference-duration.component.css']

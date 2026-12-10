@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 @Component({
+  standalone: false,
   selector: 'app-building',
   templateUrl: './building.component.html',
   styleUrls: ['./building.component.css']

@@ -3,6 +3,7 @@ import { ViewService } from 'src/app/services/view.service';
 import { HttpClient } from '@angular/common/http';
 
 @Component({
+  standalone: false,
   selector: 'app-council-view',
   templateUrl: './council-view.component.html',
   styleUrls: ['./council-view.component.css']
