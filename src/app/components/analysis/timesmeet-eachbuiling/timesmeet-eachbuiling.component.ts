@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from '../../../services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-timesmeet-eachbuiling',
   templateUrl: './timesmeet-eachbuiling.component.html',
   styleUrls: ['./timesmeet-eachbuiling.component.css']

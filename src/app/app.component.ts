@@ -3,6 +3,7 @@ import { HomeComponent } from './components/home/home.component';
 
 
 @Component({
+  standalone: false,
   selector: 'app-root',
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.css']

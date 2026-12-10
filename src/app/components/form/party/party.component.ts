@@ -3,6 +3,7 @@ import { FormGroup,FormControl,Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 
 @Component({
+  standalone: false,
   selector: 'app-party',
   templateUrl: './party.component.html',
   styleUrls: ['./party.component.css']

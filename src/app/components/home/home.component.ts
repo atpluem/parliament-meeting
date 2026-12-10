@@ -1,10 +1,9 @@
 import { Component, OnInit, HostListener } from '@angular/core';
 import { LoginService } from '../../services/login.service';
-import { element } from 'protractor';
-import * as $ from 'jquery';
 
 
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css'],

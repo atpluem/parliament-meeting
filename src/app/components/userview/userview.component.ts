@@ -2,12 +2,12 @@ import { Component, OnInit, HostListener } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
 import { LoginService } from '../../services/login.service'
 import { Usermodule } from '../../classes/usermodule';
-import { element } from 'protractor';
 import { FormGroup, FormBuilder, Validators, FormControl, Form } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 
 
 @Component({
+  standalone: false,
   selector: 'app-userview',
   templateUrl: './userview.component.html',
   styleUrls: ['./userview.component.css']

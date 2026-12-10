@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from '../../../services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-partymembercount',
   templateUrl: './partymembercount.component.html',
   styleUrls: ['./partymembercount.component.css']

@@ -1,9 +1,9 @@
 import { Component, OnInit, PipeTransform } from '@angular/core';
 import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
-import * as moment from 'moment';
 
 @Component({
+  standalone: false,
   selector: 'app-argument',
   templateUrl: './argument.component.html',
   styleUrls: ['./argument.component.css']
@@ -109,20 +109,27 @@ export class ArgumentComponent implements OnInit {
     var endtime: any;
     starttime = this.starttime.value + ":" + this.starttimemin.value + ":" + this.starttimesec.value;
     endtime = this.endtime.value + ":" + this.endtimemin.value + ":" + this.endtimesec.value;
-    var start = moment.utc(starttime, "HH:mm:ss");
-    var end = moment.utc(endtime, "HH:mm:ss");
+    const toSeconds = (t: string) => {
+      const [h, m, s] = t.split(':').map(Number);
+      return h * 3600 + m * 60 + s;
+    };
+    const start = toSeconds(starttime);
+    let end = toSeconds(endtime);
+    if (isNaN(start) || isNaN(end)) {
+      this.timeoutput = 'Invalid date';
+      return;
+    }
     // account for crossing over to midnight the next day
-    if (end.isBefore(start)) end.add(1, 'day');
+    if (end < start) end += 24 * 3600;
 
-    // calculate the duration
-    var d = moment.duration(end.diff(start));
-
-    // subtract the lunch break
-    d.subtract(30, 'minutes');
+    // calculate the duration and subtract the lunch break
+    const d = end - start - 30 * 60;
     console.log(starttime);
     console.log(endtime);
-    // format a string result
-    this.timeoutput = moment.utc(+d).format('HH:mm:ss');
+    // format a string result (wraps around midnight like moment.utc did)
+    const secs = ((d % 86400) + 86400) % 86400;
+    const pad = (n: number) => String(n).padStart(2, '0');
+    this.timeoutput = pad(Math.floor(secs / 3600)) + ':' + pad(Math.floor(secs % 3600 / 60)) + ':' + pad(secs % 60);
     //console.log(this.timeoutput);
   }
 

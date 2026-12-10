@@ -2,6 +2,7 @@ import { Component, OnInit, Input } from '@angular/core';
 import { ViewService } from 'src/app/services/view.service';
 
 @Component({
+  standalone: false,
   selector: 'app-ministry-view',
   templateUrl: './ministry-view.component.html',
   styleUrls: ['./ministry-view.component.css']

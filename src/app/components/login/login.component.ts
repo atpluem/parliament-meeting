@@ -6,6 +6,7 @@ import { LoginService } from '../../services/login.service'
 import { first } from 'rxjs/operators';
  
 @Component({
+  standalone: false,
   selector: 'app-login',
   templateUrl: './login.component.html',
   styleUrls: ['./login.component.css']

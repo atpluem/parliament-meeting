@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from 'src/app/services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-costperbuilding',
   templateUrl: './costperbuilding.component.html',
   styleUrls: ['./costperbuilding.component.css']

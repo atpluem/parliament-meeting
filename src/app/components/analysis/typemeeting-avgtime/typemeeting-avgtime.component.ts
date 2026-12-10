@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { AnalysisService } from '../../../services/analysis.service';
 
 @Component({
+  standalone: false,
   selector: 'app-typemeeting-avgtime',
   templateUrl: './typemeeting-avgtime.component.html',
   styleUrls: ['./typemeeting-avgtime.component.css']

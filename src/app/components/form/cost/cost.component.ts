@@ -5,6 +5,7 @@ import { HttpClient } from '@angular/common/http';
 
 
 @Component({
+  standalone: false,
   selector: 'app-cost',
   templateUrl: './cost.component.html',
   styleUrls: ['./cost.component.css']
